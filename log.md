@@ -1,13 +1,3 @@
-## Nov 5, 2026
-- Installed WSL2, Ubuntu 22.04, ROS 2 Humble, Gazebo Classic 11
-- Fixed .bashrc to load /opt/ros/humble
-- Set up Git + GitHub SSH
-
-## Nov 5, 2026 (Linux session 1)
-- Practiced navigation: pwd, ls -la, cd, cd -, cd ..
-- Files: mkdir -p, touch, cp, mv, rm, rm -r, echo >
-- Completed folder challenge
-
 ## Dec 24, 2026 (Drone bench setup)
 - Flashed ArduCopter 4.7.3 on Pixhawk 2.4.8, bound FrSky R-XSR to Taranis Q X7
 - Calibrated radio, accelerometer, compass and ESCs, fixed motor order and direction
