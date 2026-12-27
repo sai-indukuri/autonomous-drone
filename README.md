@@ -1,4 +1,4 @@
-# robotics-learning-log
+# autonomous-drone
  
 My notes and practice code as I learn robotics, working toward an autonomous drone that can follow a person.
  
@@ -33,7 +33,7 @@ Needs Ubuntu 22.04 and ROS 2 Humble.
  
 ```bash
 mkdir -p ~/learn_ws/src && cd ~/learn_ws/src
-git clone https://github.com/sai-indukuri/robotics-learning-log.git
+git clone https://github.com/sai-indukuri/autonomous-drone.git
 cd ~/learn_ws
 source /opt/ros/humble/setup.bash
 colcon build --symlink-install --packages-select person_follower
