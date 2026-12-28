@@ -25,6 +25,7 @@ setup(
     entry_points={
         'console_scripts': [
             'takeoff = drone_control.takeoff:main',
+            'square = drone_control.square:main'
         ],
     },
 )
