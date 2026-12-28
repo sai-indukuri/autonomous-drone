@@ -14,3 +14,9 @@
 - Wrote a launch file to start both nodes
 - Made the person walk back and forth instead of random positions
 - Debugged: build failed because setup.py used ":" instead of "=" in console_scripts
+
+## Dec 27, 2026 (ROS 2 controls a simulated drone)
+- Set up ArduPilot SITL in Ubuntu and connected it to ROS 2 with MAVROS
+- Wrote a takeoff node using services (set mode, arm, takeoff)
+- Wrote a square node that publishes position targets and checks distance to each corner
+- Debugged: MAVROS topics had no /mavros prefix until namespace:=mavros was set
