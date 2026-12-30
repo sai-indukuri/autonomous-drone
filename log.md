@@ -20,3 +20,9 @@
 - Wrote a takeoff node using services (set mode, arm, takeoff)
 - Wrote a square node that publishes position targets and checks distance to each corner
 - Debugged: MAVROS topics had no /mavros prefix until namespace:=mavros was set
+
+## Dec 29, 2026 (YOLO turns the simulated drone)
+- Wrote follow_drone: proportional controller that turns the drone toward the person
+- Wrote person_detector: YOLO finds a person in a video and publishes their position
+- Learned why it kept spinning: a recorded video is open loop, so turning never re-centers the person
+- Debugged: installing YOLO upgraded setuptools and broke colcon, fixed by pinning 59.6.0

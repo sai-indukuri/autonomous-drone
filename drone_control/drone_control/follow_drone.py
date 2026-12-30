@@ -21,6 +21,9 @@ class FollowDrone(Node):
             self.turn = MAX_TURN
         if self.turn < -MAX_TURN:
             self.turn = -MAX_TURN
+        DEAD_ZONE = 0.08
+        if abs(error) < DEAD_ZONE:
+            error = 0.0
 
         cmd = Twist()
         cmd.angular.z = self.turn

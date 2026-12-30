@@ -28,6 +28,7 @@ setup(
         'console_scripts': [
             'person = person_follower.person_publisher:main',
             'follower = person_follower.person_subscriber:main',
+            'detector = person_follower.person_detector:main',
         ],
     },
 )
