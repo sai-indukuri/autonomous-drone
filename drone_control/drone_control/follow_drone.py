@@ -3,9 +3,9 @@ from rclpy.node import Node
 from std_msgs.msg import Float32
 from geometry_msgs.msg import Twist
 
-GAIN = 1.0        # how strongly it reacts
-MAX_TURN = 0.5    # radians per second, about 30 degrees per second
-
+GAIN = 1.0
+MAX_TURN = 0.5
+DEAD_ZONE = 0.08
 
 class FollowDrone(Node):
     def __init__(self):
@@ -16,14 +16,13 @@ class FollowDrone(Node):
 
     def on_person(self, msg):
         error = msg.data - 0.5
+        if abs(error) < DEAD_ZONE:
+            error = 0.0
         self.turn = -GAIN * error
         if self.turn > MAX_TURN:
             self.turn = MAX_TURN
         if self.turn < -MAX_TURN:
             self.turn = -MAX_TURN
-        DEAD_ZONE = 0.08
-        if abs(error) < DEAD_ZONE:
-            error = 0.0
 
         cmd = Twist()
         cmd.angular.z = self.turn

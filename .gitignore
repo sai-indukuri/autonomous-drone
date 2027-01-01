@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pt
+*.mov
+*.MOV
+*.mp4
+*.avi
+runs/
