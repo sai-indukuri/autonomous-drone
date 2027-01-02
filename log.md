@@ -26,3 +26,18 @@
 - Wrote person_detector: YOLO finds a person in a video and publishes their position
 - Learned why it kept spinning: a recorded video is open loop, so turning never re-centers the person
 - Debugged: installing YOLO upgraded setuptools and broke colcon, fixed by pinning 59.6.0
+
+## Dec 30, 2026 (Level 1 complete)
+- Flew outside in Stabilize, AltHold and Loiter
+- Flight log showed Loiter holding within about 15 cm with hands off the sticks
+- Logs also showed two 2-second radio dropouts and high battery voltage sag
+
+## Dec 31, 2026 (Closed the loop)
+- Wrote person_sim: the person moves in view as the drone turns
+- Drone turned 24 degrees to face the person in about 2.5 seconds without overshooting
+
+## Jan 1, 2027 (Kalman filter)
+- Measured the baseline: following someone walking at 8 deg/s lags 8.4 degrees behind, as predicted by theory
+- Wrote a Kalman filter that estimates the person's direction and speed
+- Wrote follow_kalman: feedback plus feedforward from the estimated speed
+- Average error fell from 8.1 to 0.6 degrees in simulation, with the person hidden 25% of the time

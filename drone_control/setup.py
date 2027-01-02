@@ -27,6 +27,7 @@ setup(
             'takeoff = drone_control.takeoff:main',
             'square = drone_control.square:main',
             'follow_drone = drone_control.follow_drone:main',
+            'follow_kalman = drone_control.follow_kalman:main',
         ],
     },
 )
